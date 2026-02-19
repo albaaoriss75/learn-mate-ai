@@ -1,0 +1,5 @@
+{
+  "name": "LearnMate AI - Document Tutor",
+  "description": "An intelligent document tutor that analyzes content to create personalized study guides, explanations, and interactive quizzes using Gemini AI.",
+  "requestFramePermissions": []
+}
